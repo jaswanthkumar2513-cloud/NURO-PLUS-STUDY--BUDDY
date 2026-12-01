@@ -1,0 +1,6 @@
+{
+  "name": "NeuroPulse — AI Study Buddy",
+  "description": "AI Study Buddy & Interactive Revision Studio that transforms notes and PDFs into structured summaries, 3D flipping key term cards, and gamified exam quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
